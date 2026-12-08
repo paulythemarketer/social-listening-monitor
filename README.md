@@ -35,7 +35,6 @@ B2B teams that sell on trust and can't afford to hear about a problem from a los
 
 | Team | What it catches | What you do with it |
 |---|---|---|
-| Fintech | Complaints about blocked accounts, slow payouts and hidden fees; threads asking for an alternative to a big provider | Reply before it spreads, feed support FAQs, build pages and ads around the exact pain |
 | SaaS | Outage and price-change backlash, "X alternative" threads, missing-integration requests | Comparison and win-back pages, roadmap input, competitor campaigns |
 | Legal and professional services | Reviews and forum questions about firms in your practice area; which firms AI assistants recommend | Reputation response, content for the questions people actually ask, AI visibility work |
 | Any B2B | Who writes about you, what the market complains about, whether AI names you | One weekly page for marketing, sales and support |
@@ -125,4 +124,4 @@ Apify charges per result, so the bill depends on how many queries and sources yo
 
 ---
 
-Built by **Polina Lebedev**, product marketer: B2B go-to-market, GEO and AI visibility.
+Built by [paulythemarketer](https://github.com/paulythemarketer), product marketer: B2B go-to-market, GEO and AI visibility.
